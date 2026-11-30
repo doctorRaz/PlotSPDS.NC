@@ -27,7 +27,11 @@
 
 <img width="437" height="378" alt="Интерфейс программы" src="https://github.com/user-attachments/assets/151e807f-d72c-42d0-a85d-1b0c818b885a" />
 
-<img width="329" height="360" alt="Работа с форматами" src="https://github.com/user-attachments/assets/e1dd1c1c-dece-4ee6-aeb3-2afead9aa1bd" />
+<img height="378" alt="image" src="https://github.com/user-attachments/assets/2414baa4-0ecd-4dab-b978-547eb11cd5ab" />
+
+<img width="888" height="165" alt="image" src="https://github.com/user-attachments/assets/34c99b03-01ff-4df0-bcb7-c752e0ae98d0" />
+
+<img width="535" height="272" alt="image" src="https://github.com/user-attachments/assets/84a3eb81-85e4-4e5d-ba8c-a78e1f5391ea" />
 
 </details>
 
